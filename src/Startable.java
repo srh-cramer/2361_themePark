@@ -1,4 +1,4 @@
-package PACKAGE_NAME;
-
 public interface Startable {
+    void start();
+    void stop();
 }
